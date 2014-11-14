@@ -50,10 +50,16 @@ While viewing your repository, head into _Settings_ on the right then _Collabora
 In order to edit files in the repository, you need to **Clone the Repository**.
 Cloning the repository really means: downloading the contents of a repository to a folder on your computer.
 
+First, find the **Clone URL** of your repository. It should be listed on the right panel of your repository online.
+
 ### Windows and Mac OS
-Using the git software, 
+Using the git software, click the _+_ button, then select _Clone_.
+
+Paste in the url you copied above, specify the place you want your folder to be created, and hit _Clone_!
 
 ### Cloud9
+Click _Create New Workspace_, then _Clone from URL_.
 
+Paste in the url you copied above, and hit _Create_!
 
 Refresh the page to check for updates.

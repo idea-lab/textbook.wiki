@@ -41,3 +41,5 @@ While viewing your repository, head into _Settings_ on the right then _Collabora
 **Everyone should follow this section.**
 
 First, you need to **Clone the Repository**
+
+Refresh the page to check for updates.

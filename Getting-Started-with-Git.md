@@ -1,12 +1,35 @@
 # Getting Started with Git
-Git is a wonderfully powerful tool that we'll be using in IdeaLab to collaborate with others and backup your code.
+**Git** is a wonderfully powerful tool that we'll be using in IdeaLab to collaborate with others and backup your code.
+**GitHub** is git's online counterpart, allowing you to store and share code online.
+I highly recommend you read [The Git Parable](http://tom.preston-werner.com/2009/05/19/the-git-parable.html) to familiarize yourself with the concepts of git, at least until you reach _Branching_.
 
 ## Getting Git
 ### Windows
-The official git software for Windows can be found at:
+GitHub has reased official git software for Windows. It can be found at:
 https://windows.github.com/
 
 ### Mac OS
-https://try.github.io/levels/1/challenges/1
+GitHub has reased official git software for Mac OS. It can be found at:
+https://mac.github.com/
 
-The Git Parable: http://tom.preston-werner.com/2009/05/19/the-git-parable.html
+### Linux / Cloud9
+Git will be pre-installed in the terminal. As as Linux / C9 user, you'll mainly be using the terminal for git.
+
+A great resource for learning git for the terminal can be found here:
+https://try.github.io/levels/1/challenges/1. You may stop when you reach _1.13 - Differences_, though you are free to learn the rest if you like.
+
+## Creating a repository
+**NOTE: Only one person should do the instructions below. Everyone else can watch along.**
+
+Let's start by heading over to https://github.com/idea-lab.
+If you're not part of the IdeaLab organization on GitHub, let a Dev know.
+
+Click the _+New Repository_ and fill the following:
+
+* Repository Name: your group's project name.
+* Description: Keep it short and sweet.
+* Public: This should be selected.
+* Initialize the repository with a README: You want this to be checked.
+
+Now, click Create Repository.
+

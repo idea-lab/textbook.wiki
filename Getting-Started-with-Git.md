@@ -33,3 +33,11 @@ Click the _+New Repository_ and fill the following:
 
 Now, click Create Repository.
 
+You should see that a blank repository has been created. It should now show up on the main page of the IdeaLab organization: https://github.com/idea-lab
+
+While viewing your repository, head into _Settings_ on the right then _Collaborators_ on the left of Settings. Add all your team members below.
+
+## Editing files in the repository
+**Everyone should follow this section.**
+
+First, you need to **Clone the Repository**

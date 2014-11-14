@@ -3,6 +3,13 @@
 **GitHub** is git's online counterpart, allowing you to store and share code online.
 I highly recommend you read [The Git Parable](http://tom.preston-werner.com/2009/05/19/the-git-parable.html) to familiarize yourself with the concepts of git, at least until you reach _Branching_.
 
+**NOTE: If you are on a school computer, you'll be using Cloud9!**
+
+## Setting up Cloud9
+Head over to https://c9.io.
+
+Click the GitHub icon in the upper right to log in with your GitHub account. Done!
+
 ## Getting Git
 ### Windows
 GitHub has reased official git software for Windows. It can be found at:
@@ -37,9 +44,16 @@ You should see that a blank repository has been created. It should now show up o
 
 While viewing your repository, head into _Settings_ on the right then _Collaborators_ on the left of Settings. Add all your team members below.
 
-## Editing files in the repository
+## Cloning the Repository
 **Everyone should follow this section.**
 
-First, you need to **Clone the Repository**
+In order to edit files in the repository, you need to **Clone the Repository**.
+Cloning the repository really means: downloading the contents of a repository to a folder on your computer.
+
+### Windows and Mac OS
+Using the git software, 
+
+### Cloud9
+
 
 Refresh the page to check for updates.

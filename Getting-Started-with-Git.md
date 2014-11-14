@@ -8,7 +8,7 @@ I highly recommend you read [The Git Parable](http://tom.preston-werner.com/2009
 ## Setting up Cloud9
 Head over to https://c9.io.
 
-Click the GitHub icon in the upper right to log in with your GitHub account. Done!
+Click the GitHub icon (the Octo-Cat) in the upper right to log in with your GitHub account. Done!
 
 ## Getting Git
 ### Windows
@@ -62,4 +62,24 @@ Click _Create New Workspace_, then _Clone from URL_.
 
 Paste in the url you copied above, and hit _Create_!
 
-Refresh the page to check for updates.
+## Getting the site online
+**NOTE: One person should do the section below**
+GitHub makes all the files in gh-pages branch available as a website online - it serves them for you!
+
+We'll need to create the gh-pages branch first.  
+In the terminal, type:  
+`git checkout -b gh-pages`
+
+Now, let's create the file called `index.html` and put something trivial inside.
+
+It's time to get our file online. We'll need to commit and push our changes. Review the Learning Git tutorial above if you forget.  
+`git add -A`  
+`git commit`
+`git push origin gh-pages`
+
+## Getting changes from others
+**Everyone should do this section.**
+Type `git pull --rebase` to get the latest changes.
+Now that the gh-pages branch has been created, you can switch to the gh-pages branch by typing `git checkout gh-pages`.
+
+You're all set!

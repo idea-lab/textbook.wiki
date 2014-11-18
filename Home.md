@@ -4,6 +4,13 @@ Welcome to the IdeaLab learning wiki! In the future, this can serve as the hub o
 
 ## IdeaLab Lesson Tree
 ### Coding 
+#### Getting Started 
 * [[Getting Started with Git|Getting-Started-with-Git]]
+
+### 2D Art and Graphical Design
+
+### 3D Art
+
+###Audio
 
 _More coming soon..._

@@ -12,5 +12,5 @@ Welcome to the IdeaLab learning wiki! In the future, this can serve as the hub o
 ## 3D Art
 
 ##Audio
-
+* [[Understanding Digital Audio|Understanding-Digital-Audio]]
 _More coming soon..._

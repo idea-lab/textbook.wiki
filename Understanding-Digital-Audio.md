@@ -1,15 +1,15 @@
-Understanding the processing behind storing audio in a digital format is a crucial first step to becoming a digital musician or sound designer.  
+Understanding the process behind storing audio in a digital format is a crucial first step to becoming a digital musician or sound designer.  
 [You can find a video summarizing majority of the following lesson here](https://www.youtube.com/watch?v=W2-FP7twy8s)
 
 ## How Audio is Stored
-In real life, sound is a continuous wave. This wave cannot be perfectly stored in the form of a digital file because computers store information in binary form (0s and 1s). In order to store a playable audio file on the computer, the sound wave is converted into a set of data points called samples.  
+In real life, sound is a continuous wave. This wave cannot be perfectly stored in the form of a digital file because computers store information in binary form (0s and 1s). In order for a computer to store playable audio, the sound wave must be turned into a set of data points called samples.
 ![Digital Wave](https://upload.wikimedia.org/wikipedia/commons/2/21/4-bit-linear-PCM.svg)
 
 ## Pulse-Code Modulation (PCM)
-PCM is the most raw and uncompressed form a digital audio, and all audio files are converted into PCM when they are processed or played back. PCM is measured in sampling rate, bit depth, and bit rate
+PCM is the raw and uncompressed form a digital audio, and all audio files are converted into PCM when processed or played. PCM is measured in sampling rate, bit depth, and bit rate.
 
 ### Sampling Rate
-Sampling rate is the number of samples taken per second in a PCM track. This is measured in hertz (Hz), which stands for repetitions per second. Theoretically, a higher sampling rate allows for a greater amount of detail to be stored. However, the difference between audio with an average sampling rate and audio with a very high sampling rate is negligible, as everyday audio files have a high enough sampling rate to accurately reproduce audio on a practical level. Common sampling rates are 44,100 Hz, 48,000 Hz, and very rarely 96,000 Hz and 192,000 Hz.  
+Sampling rate is the number of samples taken per second in a PCM track. This is measured in hertz (Hz), which stands for repetitions per second. Theoretically, a higher sampling rate allows for a greater amount of detail to be stored. However, the difference between audio with an average sampling rate and audio with a very high sampling rate is negligible, as everyday audio files have a high enough sampling rate to accurately reproduce audio on a practical level. Common audio files have sampling rates of 44,100 Hz, 48,000 Hz, and very rarely 96,000 Hz and 192,000 Hz.  
 ![Sampling Rate] (http://www.jazzpoparkisto.net/audio/webpictures/samplingrate.jpg)
 
 ### Bit Depth

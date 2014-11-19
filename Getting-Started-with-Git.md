@@ -1,4 +1,3 @@
-# Getting Started with Git
 **Git** is a wonderfully powerful tool that we'll be using in IdeaLab to collaborate with others and backup your code.
 **GitHub** is git's online counterpart, allowing you to store and share code online.
 I highly recommend you read [The Git Parable](http://tom.preston-werner.com/2009/05/19/the-git-parable.html) to familiarize yourself with the concepts of git, at least until you reach _Branching_.

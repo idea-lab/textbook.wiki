@@ -9,21 +9,21 @@ In real life, sound is a continuous wave. This wave cannot be perfectly stored i
 PCM is the most raw and uncompressed form a digital audio, and all audio files are converted into PCM when they are processed or played back. PCM is measured in sampling rate, bit depth, and bit rate
 
 ### Sampling Rate
-Sampling rate is the number of samples taken per second in a PCM track. This is measured in hertz (Hz), which stands for repetitions per second. Theoretically, the higher the sampling rate, the more detail is stored. However, the difference between audio with an average sampling rate and audio with a very high sampling rate is negligible, as everyday audio files have a high enough sampling rate to accurately reproduce audio. Common sampling rates are 44,100 Hz, 48,000 Hz, and very rarely 96,000 Hz and 192,000 Hz.  
+Sampling rate is the number of samples taken per second in a PCM track. This is measured in hertz (Hz), which stands for repetitions per second. Theoretically, a higher sampling rate allows for a greater amount of detail to be stored. However, the difference between audio with an average sampling rate and audio with a very high sampling rate is negligible, as everyday audio files have a high enough sampling rate to accurately reproduce audio on a practical level. Common sampling rates are 44,100 Hz, 48,000 Hz, and very rarely 96,000 Hz and 192,000 Hz.  
 ![Sampling Rate] (http://www.jazzpoparkisto.net/audio/webpictures/samplingrate.jpg)
 
 ### Bit Depth
-Bit depth is the number of bits stored in each sample in a PCM track, which represents the state the the sound wave when the sample was taken. Because digital samples can only be represented in set values, a higher bit depth increases the resolution and dynamic range of an audio track. Common bit depths include 16 bit, 24 bit, and 32 bit.  
+Bit depth is the number of bits stored in each sample in a PCM track, which represents the state of the sound wave at the point where the sample was taken. Because digital samples can only be represented in set values, a higher bit depth increases the resolution and dynamic range of an audio track. Common bit depths include 16 bit, 24 bit, and 32 bit.  
 ![Bit Depth](https://documentation.apple.com/en/finalcutpro/usermanual/Art/L01/L0108_BitGraph.png)
 
 ### Bit Rate
-Bit rate is the average amount of data per second in a file. This can apply to any form file on a computer that streams a continuous amount of information, however this is very important to audio specifically. Because sampling rate and bit depth are both standard in audio files and change the overall quality of a sound file very little, bit rate is the measurement most commonly used to determine the quality of an audio file. Bit rate is usually represented in kilobits per second (kbps).
+Bit rate is the average amount of data per second in a file. This can apply to any file format that contains a continuous stream of information, however this is very important to audio specifically. Because sampling rate and bit depth are both standard in common audio files and change the overall quality of a sound file very little, bit rate is the measurement most commonly used to determine the quality of an audio file. Bit rate is usually represented in kilobits per second (kbps).
 
 ## Common Audio File Formats
 PCM is raw, uncompressed audio. Because of this, audio is almost never stored in this format, but is instead encoded into other file types. These files types are decoded back into PCM during playback or processing. There a two types of encoded audio files: lossless and lossy.
 
 ### Lossless
-Lossless audio files are files that encode audio in a way includes all of the data from the original source. With lossless audio, no data is lost. This means that lossless audio files are of higher quality, but are also much bigger. Lossless audio is also not as well supported as lossy, as most files are in a lossy format for practicality reasons. Depending on the level of compression, lossless files can range in bit rate from under 700 kbps to over 2,000 kbps (keep in mind these boundaries are for the most part extreme cases).
+Lossless audio files are files that encode audio in a way includes all of the data from the original source. With lossless audio, no data is lost. This means that lossless audio files are of higher quality, but are also much bigger. Lossless audio is also not as well supported as lossy, as most files are in a lossy format for practicality reasons. Depending on the level of compression, lossless files can range in bit rate from under 700 kbps to over 2,000 kbps (keep in mind these boundaries are for the most part extreme cases). Because of the nature of lossless audio, a higher bit rate does not mean higher quality audio.
 
 #### Free Lossless Audio Codec (FLAC)
 FlAC is a compressed, lossless audio format. This means that FLAC files are compressed in order to save space, but retain all of the information of the source. FLAC is the fastest and most widely used and supported lossless audio codec today, and tends to be smaller in size compared to other lossless formats.

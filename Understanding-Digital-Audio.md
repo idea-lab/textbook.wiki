@@ -13,3 +13,6 @@ Sampling rate is the number of samples taken per second in a PCM track. This is 
 Bit depth is the number of bits stored in each sample in a PCM track, which represents the state the the sound wave when the sample was taken. Because digital samples can only be represented in set values, a higher bit depth increases the resolution and dynamic range of an audio track. Common bit depths include 16 bit, 24 bit, and 32 bit.  
 ![Bit Depth](https://documentation.apple.com/en/finalcutpro/usermanual/Art/L01/L0108_BitGraph.png)
 ## Bit Rate
+Bit rate is the average amount of data per second in a file. This can apply to any form file on a computer that streams a continuous amount of information, however this is very important to audio specifically. Because sampling rate and bit depth are both standard in audio files and change the overall quality of a sound file very little, bit rate is the measurement most commonly used to determine the quality of an audio file. Bit rate is usually represented in kilobits per second (kbps).
+# Common Audio File Formats
+PCM is raw, uncompressed audio. Because of this, audio is almost never stored in this format, but is instead encoded into other file types. These files types are decoded back into PCM during playback or processing. There a two types of encoded audio files: lossless and lossy.

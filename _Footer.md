@@ -1,1 +1,1 @@
-Please do not edit this page with explicit permission from the a member of the dev group.
+Please do not edit this page without explicit permission from a member of the dev group.

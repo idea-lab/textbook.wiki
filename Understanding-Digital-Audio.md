@@ -1,5 +1,3 @@
-**Understanding Digital Audio**
-===============================
 [You can find a video summarizing majority of the following lesson here](https://www.youtube.com/watch?v=W2-FP7twy8s)
 
 # How Audio is Stored

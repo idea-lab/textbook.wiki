@@ -2,7 +2,7 @@ Understanding the processing behind storing audio in a digital format is a cruci
 [You can find a video summarizing majority of the following lesson here](https://www.youtube.com/watch?v=W2-FP7twy8s)
 
 ## How Audio is Stored
-In real life, sound is a continuous wave. This wave cannot be perfectly stored in the form of a digital file because computers store things in binary form (0s and 1s). In order to store a playable audio file on the computer, the sound wave is converted into a set of data points called samples.  
+In real life, sound is a continuous wave. This wave cannot be perfectly stored in the form of a digital file because computers store information in binary form (0s and 1s). In order to store a playable audio file on the computer, the sound wave is converted into a set of data points called samples.  
 ![Digital Wave](https://upload.wikimedia.org/wikipedia/commons/2/21/4-bit-linear-PCM.svg)
 
 ## Pulse-Code Modulation (PCM)

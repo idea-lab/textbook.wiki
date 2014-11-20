@@ -1,5 +1,5 @@
 Understanding the process behind storing audio in a digital format is a crucial first step to becoming a digital musician or sound designer.  
-[You can find a video summarizing the majority of the following lesson here](https://www.youtube.com/watch?v=W2-FP7twy8s)
+[You can view a supplementary video on sampling rate, bit depth, and interpolation here.](https://www.youtube.com/watch?v=W2-FP7twy8s)
 
 ## How Audio is Stored
 In real life, sound is a continuous wave. This wave cannot be perfectly stored in the form of a digital file because computers store information using binary (0s and 1s). In order for a computer to store playable audio, the sound wave must be turned into a set of data points called samples.  

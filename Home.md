@@ -1,8 +1,8 @@
-**IdeaLab Online Textbook Wiki**
+**IdeaLab Online Textbook**
 ====================
-Welcome to the IdeaLab learning wiki! In the future, this can serve as the hub of all learning materials and lessons. As we've just created it, don't expect it to contain much.
+Welcome to the IdeaLab online textbook! In the future, this can serve as the hub of all learning materials and lessons. This is currently a very early work in progress, so please be patient if what you're looking for isn't here.
 
-# IdeaLab Lesson Tree
+# Lesson Tree
 ## Coding 
 ### Getting Started 
 * [[Getting Started with GitHub And C9]]

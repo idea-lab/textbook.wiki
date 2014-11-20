@@ -27,7 +27,7 @@ Bit depth is the number of bits in each sample in a PCM track. The value stored 
 _A higher bit depth allows for more precise and accurate samples._
 
 ### Bit Rate
-Bit rate is the average amount of data per second in a file, and is usually represented in kilobits per second (kbps), and often used as a measurement of the space taken by an encoded audio file. This can apply to any file format that contains a continuous stream of information, however this is very important to audio specifically. Bit rate in audio is the total memory of all channels in a file. This means that a stereo track will have twice the bit rate as the same track in mono (2 is 1 * 2. Do the math).
+Bit rate is the average amount of data per second in a file, and is usually represented in kilobits per second (kbps), and often used as a measurement of the space taken by an encoded audio file. This can apply to any file format that contains a continuous stream of information, however this is very important to audio specifically. Bit rate in audio is the total memory of all channels in a file. This means that a stereo track will have twice the bit rate as the same track in mono (1 * 2 = 2. Do the math).
 
 ## Common Audio File Formats
 PCM is raw, uncompressed audio. Because of this, audio is almost never stored in this format, but is instead encoded into other file types. These files types are decoded back into PCM during playback or processing. There a two types of encoded audio files: lossless and lossy.

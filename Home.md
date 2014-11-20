@@ -1,4 +1,4 @@
-**IdeaLab Learning Wiki**
+**IdeaLab Online Textbook Wiki**
 ====================
 Welcome to the IdeaLab learning wiki! In the future, this can serve as the hub of all learning materials and lessons. As we've just created it, don't expect it to contain much.
 

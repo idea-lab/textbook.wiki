@@ -7,7 +7,7 @@ In real life, sound is a continuous wave. This wave cannot be perfectly stored i
 _Notice how the blue samples occur in regular intervals and are in line with the grid._
 
 ## Pulse-Code Modulation (PCM)
-PCM is the raw and uncompressed form a digital audio, and all audio files are converted into PCM when processed or played. PCM is measured in audio channels, sampling rate, bit depth, and bit rate.
+PCM is the raw and uncompressed form a digital audio, and all audio files are converted into PCM when processed or played. PCM is measured using audio channels, sampling rate, bit depth, and bit rate.
 
 ### Audio Channels
 Each channel in an audio file contains unique audio track, and represents sound coming from a specific direction. Audio with one center channel is known as mono, and is usually used to record single instruments or sound effects. Audio with a separate left and right channel is known as stereo, and most music available today is in stereo. Games and movies often support surround sound, which usually comes in the form of 5.1 or 7.1 surround sound. The .1 in 5.1 and 7.1 stands for the subwoofer channel which is used in big speaker setups that include a subwoofer, a speaker dedicated to bass.  

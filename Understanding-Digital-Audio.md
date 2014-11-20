@@ -6,7 +6,12 @@ In real life, sound is a continuous wave. This wave cannot be perfectly stored i
 ![Digital Wave](https://upload.wikimedia.org/wikipedia/commons/2/21/4-bit-linear-PCM.svg)
 
 ## Pulse-Code Modulation (PCM)
-PCM is the raw and uncompressed form a digital audio, and all audio files are converted into PCM when processed or played. PCM is measured in sampling rate, bit depth, bit rate, audio channels.
+PCM is the raw and uncompressed form a digital audio, and all audio files are converted into PCM when processed or played. PCM is measured in audio channels, sampling rate, bit depth, and bit rate.
+
+### Audio Channels
+Each channel in an audio file contains unique audio track, and represents sound coming from a specific direction. Audio with one center channel is known as mono, and is usually used to record single instruments or sound effects. Audio with a separate left and right channel is known as stereo, and most music available today is in stereo. Games and movies often support surround sound, which usually comes in the form of 5.1 or 7.1 surround sound. The .1 in 5.1 and 7.1 stands for the subwoofer channel, or the bass channel which is used in big speaker setups that include a subwoofer, a speaker dedicated to bass.  
+![7.1 Layout](http://web.uvic.ca/~rbhatia/engl401/HomeTheatre/surround71.gif)  
+_The Standard Layout for a Set of 7.1 Surround Sound Speakers_
 
 ### Sampling Rate
 Sampling rate is the number of samples taken per second in a PCM track. This is measured in hertz (Hz), which stands for repetitions per second. Theoretically, a higher sampling rate allows for a greater amount of detail to be stored. However, the difference between audio with a standard sampling rate and audio with a very high sampling rate is negligible, as everyday audio files have a high enough sampling rate to accurately reproduce audio on a practical level. Common audio files have sampling rates of 44,100 Hz, 48,000 Hz, and very rarely 96,000 Hz and 192,000 Hz.  
@@ -15,11 +20,6 @@ Sampling rate is the number of samples taken per second in a PCM track. This is 
 ### Bit Depth
 Bit depth is the number of bits in each sample in a PCM track. The value stored in these bits represents the state of the sound wave at the point where the sample was taken. Because digital samples can only be represented in set values, a higher bit depth increases the precision and dynamic range of an audio track. Common bit depths include 16 bit, 24 bit, and 32 bit. Most audio is usually encoded in with 16 bit depth. Keep in mind that, like sampling rate, the difference between a standard 16 bit audio track and a high depth 32 bit audio track is negligible **during normal playback**. However, audio is often **processed** in 32 bit or 32 bit float (float = decimals) in order to minimized rounding errors caused by processing algorithms.  
 ![Bit Depth](https://documentation.apple.com/en/finalcutpro/usermanual/Art/L01/L0108_BitGraph.png)
-
-### Audio Channels
-Each channel in an audio file contains unique audio data, and represents sound coming from a certain direction. Audio with one channel is known as mono, and is usually used to record single instruments or sound effects. Audio with a separate left and right channel is known as stereo, and most music available today is in stereo. Games and movies often support surround sound, which usually comes in the form of 5.1 or 7.1 surround sound. The .1 in 5.1 and 7.1 stands for the subwoofer channel, or the bass channel which is used in big speaker setups that include a subwoofer, a speaker dedicated to bass.  
-![7.1 Layout](http://web.uvic.ca/~rbhatia/engl401/HomeTheatre/surround71.gif)  
-_7.1 Channel Surround Sound Layout_
 
 ### Bit Rate
 Bit rate is the average amount of data per second in a file, and is usually represented in kilobits per second (kbps), and often used as a measurement of the space taken by an encoded audio file. This can apply to any file format that contains a continuous stream of information, however this is very important to audio specifically. Bit rate in audio is the total memory of all channels in a file. This means that a stereo track will have twice the bit rate as the same track in mono (2 is 1 * 2. Do the math).

@@ -4,7 +4,7 @@ Understanding the process behind storing audio in a digital format is a crucial 
 ## How Audio is Stored
 In real life, sound is a continuous wave. This wave cannot be perfectly stored in the form of a digital file because computers store information using binary (0s and 1s). In order for a computer to store playable audio, the sound wave must be turned into a set of data points called samples.  
 ![Digital Wave](https://upload.wikimedia.org/wikipedia/commons/2/21/4-bit-linear-PCM.svg)  
-_Notice how the blue samples occur in set intervals and are in line with the grid._
+_Notice how the blue samples occur in regular intervals and are in line with the grid._
 
 ## Pulse-Code Modulation (PCM)
 PCM is the raw and uncompressed form a digital audio, and all audio files are converted into PCM when processed or played. PCM is measured in audio channels, sampling rate, bit depth, and bit rate.

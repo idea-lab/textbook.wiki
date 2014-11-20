@@ -1,6 +1,6 @@
 **IdeaLab Online Textbook**
 ====================
-Welcome to the IdeaLab online textbook! In the future, this can serve as the hub of all learning materials and lessons. This is currently a very early work in progress, so please be patient if what you're looking for isn't here.
+Welcome to the IdeaLab online textbook! In the future, this will serve as the hub of all learning materials and lessons. This is currently a very early work in progress, so please be patient if what you're looking for isn't here.
 
 # Lesson Tree
 ## Coding 

@@ -5,8 +5,10 @@ Welcome to the IdeaLab online textbook! In the future, this will serve as the hu
 # Lesson Tree
 ## Coding 
 ### Getting Started 
+
 1. [[Getting Started with GitHub And C9]]
 2. [[Configuring a Website with GitHub]]
+
 ## 2D Art and Graphical Design
 
 ## 3D Art

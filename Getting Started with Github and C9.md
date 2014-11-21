@@ -41,5 +41,7 @@ Paste in the **Clone URL** you copied above, and hit _Create_!
 _Once you've cloned it, be sure to share the link with your peers and give them editing permissions._
 
 You're all set! Your team can begin editing immediately, and view your work using the Preview menu>Live Preview.
-## Getting your project online
-This should be covered in another tutorial, coming soon!
+
+## Next steps
+The next step once you've set up and done some work on your site is to give your project a home online.
+After you have a website foundation, head over to [[Configuring a Website with GitHub]].

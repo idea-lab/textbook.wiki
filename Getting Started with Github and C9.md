@@ -2,7 +2,7 @@
 **GitHub** is git's online counterpart, allowing you to store and share code online.
 
 ## Creating a repository
-**NOTE: Only one person should do the instructions in this section. Everyone else can watch along.**
+**NOTE: Only one person per team should do the instructions in this section. Everyone else can watch along.**
 
 _Let's start by heading over to https://github.com/idea-lab._
 

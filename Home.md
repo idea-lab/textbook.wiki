@@ -10,6 +10,7 @@ Welcome to the IdeaLab online textbook! In the future, this will serve as the hu
 2. [[Configuring a Website with GitHub]]
 
 ## 2D Art and Graphical Design
+* [[Basics of 2D Art]]
 
 ## 3D Art
 

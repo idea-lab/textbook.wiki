@@ -1,7 +1,7 @@
 Making digital audio is a complicated process, so it's very important to know what exactly your doing. This article is an overview of what exactly digital composition entails.
 
 ## Before You Start
-Having the right gear is very important to digital composition. If you haven't already, head over to [[this article|]] for gear recommendations.
+Having the right gear is very important to digital composition. If you haven't already, head over to [[this article|Getting the Right Gear]] for gear recommendations.
 
 ## Step 1: Source
 Sound has to come from somewhere. Where exactly it comes from depends on the music you're making and the resources you have. There are three major types of sound sources: recorded, sampled, and synthesized. These three can be used in together in a singe audio track.

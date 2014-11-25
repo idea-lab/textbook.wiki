@@ -5,16 +5,28 @@ You will probably be using headphones. Why? Because it's practical. Speakers are
 
 ## Types of Headphones
 ### Circumaural (Over-Ear)
-Circumaural headphones are the big, heavy, non-portable headphones with big ear cups that surround your ears. Most high end recording and mastering studios use these kind of headphones, as they tend to go very high end. Keep in mind that these can be BIG, and I only recommend using them at home or at a set workstation.
+Circumaural headphones are the big, heavy, non-portable headphones with big ear cups that surround your ears. Most high end recording and mastering studios use these kind of headphones, as they tend to go very high end. Keep in mind that these can be BIG, and I only recommend using them at home or at a set workstation.  
+
+![Sennheiser HD 600](http://en-us.sennheiser.com/images/716/all/square/3055/square_louped_hd_600_01_sq_sennheiser.png)  
+_The Sennheiser HD 600 is a classic in the audiophile community._
 
 ### Supra-aural (On-Ear)
-Supra-aural headphones sit on top of the ear. They tend to be smaller and lighter than circumaural headphones, but are not very practical performance-wise due to their inefficiency in blocking outside noise. These headphones are often used mostly for stylistic appeal, although there are numerous exceptions in the market.
+Supra-aural headphones sit on top of the ear. They tend to be smaller and lighter than circumaural headphones, but are not very practical performance-wise due to their inefficiency in blocking outside noise. These headphones are often used mostly for stylistic appeal, although there are numerous exceptions in the market.  
+
+![Yamaha HPH-200](http://media.djmania.net/images/extra/Yamaha_HPH_200_3.jpg)  
+_The Yamaha HPH-200 is a personal favorite of mine._
 
 ### Earbuds
-Earbuds are the white beady things that come with your Apple iDevice. They sit on the inside of the earlobe, and are therefore easy to use but also very inefficient in isolating sound. The vast majority of earbuds are very low end and cheap, with the few exceptions very hard to find and acquire. It is generally recommended that you do not try using earbuds for professional purposes.
+Earbuds are the white beady things that come with your Apple iDevice. They sit on the inside of the earlobe, and are therefore easy to use but also very inefficient in isolating sound. The vast majority of earbuds are very low end and cheap, with the few exceptions very hard to find and acquire. It is generally recommended that you do not try using earbuds for professional purposes.  
+
+![Yuin Pk2](http://cdn.head-fi.org/5/59/5909ef60_0020490002_2672.jpeg)  
+_The Yuin Pk series contains some of the few high end earbuds._
 
 ### In Ear Monitors (IEMs)
 IEMs are the type of headphones that are stuck into the ear like an earplug. These are often called earbuds, even though they are actually very different things. IEMs are the best type of headphones for portable use, as they tend to be very good at blocking external noises. They are often by performers when performing live, as they are very small and can be used very discretely. High end IEMs can be custom molded, making them more comfortable and accurate.
+
+![UE Customs](http://www.blogcdn.com/www.engadget.com/media/2012/05/ue-personal-monitor-black-back.jpg)  
+_The Ultimate Ears custom IEMs are a well known brand of custom IEMs._
 
 ## General Headphone Terminology
 
@@ -23,6 +35,7 @@ The type of headphones that are labeled as "noise canceling headphones" are acti
 
 ### Open vs Closed Headphones
 Closed headphones have earcups with that are covered completely by solid materials, whereas open headphones have earcups that are open to the surround environment. Because of this, open headphones have very low sound isolation and closed headphones **tend to** have higher noise isolation. Why have open headphones? Because they can sound much better. Because of the nature sound, closed headphones allows for sound to become congested inside the earcups. Open headphones enable sound to breathe, allowing for clearer sound. Due to the way they're designed all IEMs are closed, and all earbuds are open. Circumaural and supra-aural headphones can be either, although most supra-aural headphones are closed.
+
 ![Open vs Closed](http://blog.mobilemars.com/wp-content/uploads/2013/11/closed-vs-open-back-headphones.jpg)  
 _Notice the difference between material on the back of the earcups._
 

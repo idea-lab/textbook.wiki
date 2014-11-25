@@ -6,3 +6,5 @@ You will probably be using headphones. Why? Because it's practical. Speakers are
 ## Types of Headphones
 ### Circumaural (Over-Ear)
 Circumaural headphones are the big, heavy, non-portable headphones with big ear cups that surround your ears. Most high end recording and mastering studios use these kind of headphones, as they tend to go very high end. Keep in mind that these can be BIG, and I only recommend using them at home or at a set workstation.
+
+### Supra-aural (On-Ear)

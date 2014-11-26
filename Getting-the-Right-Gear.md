@@ -42,13 +42,14 @@ _Notice the difference between material on the back of the earcups._
 ## Recommendations Product
 ### Headphones
 #### Circumaural
-* [Sennheiser Hd 598]()
+* [Sennheiser Hd 598](http://www.amazon.com/Sennheiser-HD-598-Over-Ear-Headphones/dp/B0042A8CW2/ref=sr_1_1?ie=UTF8&qid=1417031696&sr=8-1&keywords=sennheiser+hd+598)
 
 #### Supra-aural
-* [Yamaha HPH-200]()
+* [Yamaha HPH-200](http://www.amazon.com/Yamaha-HPH200BL-HPH-200BL-Headphone/dp/B00591GIQK/ref=sr_1_1?ie=UTF8&qid=1417031721&sr=8-1&keywords=yamaha+hph-200&pebp=1417031528084)
+* [Onkyo ES-FC300](http://www.amazon.com/Onkyo-ES-FC300-On-Ear-Headphones-Red/dp/B008FQKKB0/ref=sr_1_2?ie=UTF8&qid=1417031890&sr=8-2&keywords=onkyo+es-hf300)
 
 #### Earbuds
-* NO
+* **NO**
 
 #### IEMs
 * 

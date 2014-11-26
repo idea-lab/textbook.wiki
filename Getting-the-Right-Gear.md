@@ -11,7 +11,7 @@ Circumaural headphones are the big, heavy, non-portable headphones with big ear 
 _The Sennheiser HD 600 is a classic in the audiophile community._
 
 ### Supra-aural (On-Ear)
-Supra-aural headphones sit on top of the ear. They tend to be smaller and lighter than circumaural headphones, but are not very practical performance-wise due to their inefficiency at blocking outside noise. These headphones are often used mostly for stylistic appeal, although there are numerous exceptions in the market.  
+Supra-aural headphones sit on top of the ear. They tend to be smaller and lighter than circumaural headphones, but are not as efficient at blocking outside noise. These headphones tend to be the most stylistically focused, but that doesn't mean they don't sound good.
 
 ![Yamaha HPH-200](http://media.djmania.net/images/extra/Yamaha_HPH_200_3.jpg)  
 _The Yamaha HPH-200 is a personal favorite of mine._
@@ -43,10 +43,11 @@ _Notice the difference between material on the back of the earcups._
 ### Headphones
 #### Circumaural
 * [Sennheiser Hd 598](http://www.amazon.com/Sennheiser-HD-598-Over-Ear-Headphones/dp/B0042A8CW2/ref=sr_1_1?ie=UTF8&qid=1417031696&sr=8-1&keywords=sennheiser+hd+598)
+* [Onkyo ES-FC300](http://www.amazon.com/Onkyo-ES-FC300-On-Ear-Headphones-Red/dp/B008FQKKB0/ref=sr_1_2?ie=UTF8&qid=1417031890&sr=8-2&keywords=onkyo+es-hf300)
 
 #### Supra-aural
 * [Yamaha HPH-200](http://www.amazon.com/Yamaha-HPH200BL-HPH-200BL-Headphone/dp/B00591GIQK/ref=sr_1_1?ie=UTF8&qid=1417031721&sr=8-1&keywords=yamaha+hph-200&pebp=1417031528084)
-* [Onkyo ES-FC300](http://www.amazon.com/Onkyo-ES-FC300-On-Ear-Headphones-Red/dp/B008FQKKB0/ref=sr_1_2?ie=UTF8&qid=1417031890&sr=8-2&keywords=onkyo+es-hf300)
+* [Sennheiser Momentum On-Ear](http://www.amazon.com/Sennheiser-Momentum-On-Ear-Headphone/dp/B00DKPXVEY)
 
 #### Earbuds
 * **NO**

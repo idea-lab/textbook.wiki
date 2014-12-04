@@ -31,6 +31,6 @@ Due to limited time and resources, we can't write articles for everything under 
 ## Game Design
 ### Internal
 ### External
-* [Extra Credits: Videos on Pretty Much Everything Game Design](https://www.youtube.com/user/ExtraCreditz)
+* [Extra Credits: Videos on Everything Game Design](https://www.youtube.com/user/ExtraCreditz)
 
 _More coming soon..._

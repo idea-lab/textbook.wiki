@@ -16,3 +16,8 @@ A sample is a small prerecorded sound. These samples are arranged and processed 
 Since recording instruments is not always practical and you can only do so much with samples, you will most likely be used synthesized instruments. A synthesized instrument is an instrument that artificially calculates and creates a sound. This means electronic synthesizers (WUBWUBWUBWEEEEEE), but also natural instruments and sound effects. Unlike sampling and recording, only the actual synthesizer algorithms are acquired from an external source. The sound itself is created on your computer using said algorithms.
 
 ## Step 2: Processing
+
+## Step 3: Export
+After the audio has been edited, processed, and mastered, it must be exported into an encoded form before it is shared or used. See [[this article|Understanding-Digital-Audio-Encoding]] to learn about the encoding process and file formats.
+
+## Step 4: Implementation

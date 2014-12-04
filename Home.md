@@ -24,7 +24,7 @@ Due to limited time and resources, we can't write articles for everything under 
 
 ## Audio
 ### Internal
-* [[Understanding Digital Audio Encoding]]
+* [[Understanding Digital Audio]]
 
 ### External
 

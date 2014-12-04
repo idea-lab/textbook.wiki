@@ -22,9 +22,15 @@ Due to limited time and resources, we can't write articles for everything under 
 ### Internal
 ### External
 
-##Audio
+## Audio
 ### Internal
 * [[Understanding Digital Audio]]
 
 ### External
+
+## Game Design
+### Internal
+### External
+* [Extra Credits: Videos on Pretty Much Everything Game Design](https://www.youtube.com/user/ExtraCreditz)
+
 _More coming soon..._

@@ -70,10 +70,13 @@ Shadows are NOT black. Light is NOT white. Oh my gosh, what is this crazy logic?
 
 If you want accurate shadows and highlights, keep in mind that shadows get more saturated as they get darker. That means that you have to move your color-picker more to the right as you go down. 
 
-Also, having a bit of purple in your shadows and yellow in your light will provide you with stronger, more contrasting colors. (The same works with red and green, orange and blue, etc. Just try to keep them at opposite ends of the color wheel. We will talk about multiple light soures later.
+Also, having a bit of purple in your shadows and yellow in your light will provide you with stronger, more contrasting colors. (The same works with red and green, orange and blue, etc. Just try to keep them at opposite ends of the color wheel or in accordance with the color scheme. We will talk about multiple light soures later.)
 
 <h2>Color schemes and mixing</h2>
 
-But what if you are using multiple light sources? Well then, it is best to
+There is a magical device called a color wheel. It contains the spectrum of colors. The ones that work together are either 180 degrees away (complementary) or 120 degrees away (tertiary) or next to each other (analogous). Sometimes, a third color will be added to a complementary scheme to make the contrast less stark. There are also other color schemes, but we will not go over them at this point.
 
 <h2>How to improve</h2>
+-Be open to critiques.
+-Always experiment.
+-Observe the world around you.

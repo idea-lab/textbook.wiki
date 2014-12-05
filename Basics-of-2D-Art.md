@@ -77,6 +77,9 @@ Also, having a bit of purple in your shadows and yellow in your light will provi
 There is a magical device called a color wheel. It contains the spectrum of colors. The ones that work together are either 180 degrees away (complementary) or 120 degrees away (tertiary) or next to each other (analogous). Sometimes, a third color will be added to a complementary scheme to make the contrast less stark. There are also other color schemes, but we will not go over them at this point.
 
 <h2>How to improve</h2>
+
 -Be open to critiques.
+
 -Always experiment.
+
 -Observe the world around you.

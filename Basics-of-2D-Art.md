@@ -1,5 +1,3 @@
-## Basics of 2D Art
-
 2D art is a very important skill for making concepts, designing scenes, and- of course- providing the framework for 2D games. Don't think that you can get through with just 3D rendering or your little sister's super kawaii-neko-sugoi-senpai drawings. It's time to learn how to draw.
 
 ### What NOT to do

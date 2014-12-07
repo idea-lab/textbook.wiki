@@ -16,8 +16,10 @@ Due to limited time and resources, we can't write articles for everything under 
 
 ## 2D Art and Graphical Design
 ### Internal
-* [Basics of 2D Art
+* [[Basics of 2D Art]]
+
 ### External
+* [Online Color Wheel and Color Scheme Selector](https://color.adobe.com/)
 
 ## 3D Art
 ### Internal

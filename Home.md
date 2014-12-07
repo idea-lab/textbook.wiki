@@ -16,6 +16,7 @@ Due to limited time and resources, we can't write articles for everything under 
 
 ## 2D Art and Graphical Design
 ### Internal
+* [Basics of 2D Art
 ### External
 
 ## 3D Art

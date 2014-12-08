@@ -2,7 +2,10 @@
 ====================
 Welcome to the IdeaLab online textbook! In the future, this will serve as the hub of all learning materials and lessons. This is currently a very early work in progress, so please be patient if what you're looking for isn't here.
 
-Due to limited time and resources, we can't write articles for everything under the sun. In order to compensate for this, the textbook contains external sources. The sources are tagged with labels such as "Video:", "Link:", "Tool:" and "Channel:" respectively.
+Due to limited time and resources, we can't write articles for everything under the sun. In order to compensate for this, the textbook contains external sources. These sources are tagged with labels such as "Video:", "Link:", "Tool:" and "Channel:" respectively.
+
+Please not that articles that appear in the _Pages_ sidebar but not on the home page are likely unfinished and should you choose to view them you are to do so at your own risk.
+
 # Lesson Tree
 
 ## Coding 

@@ -22,6 +22,7 @@ Please note that articles that appear in the _Pages_ sidebar but not on the home
 
 ## Audio
 * [[Understanding Digital Audio Encoding]]
+* [Site: Music Theory for Musicians and Normal People](http://tobyrush.com/theorypages/index.html)
 
 ## Game Design
 * [Channel: Extra Credits (For Videos on Everything Game Design)](https://www.youtube.com/user/ExtraCreditz)

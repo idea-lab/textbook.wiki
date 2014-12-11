@@ -39,18 +39,9 @@ Closed headphones have earcups that are covered completely by solid materials, w
 ![Open vs Closed](http://blog.mobilemars.com/wp-content/uploads/2013/11/closed-vs-open-back-headphones.jpg)  
 _Notice the difference in material on the back of the earcups._
 
-## Recommendations Product
-### Headphones
-#### Circumaural
-* [Sennheiser Hd 598](http://www.amazon.com/Sennheiser-HD-598-Over-Ear-Headphones/dp/B0042A8CW2/ref=sr_1_1?ie=UTF8&qid=1417031696&sr=8-1&keywords=sennheiser+hd+598)
-* [Onkyo ES-FC300](http://www.amazon.com/Onkyo-ES-FC300-On-Ear-Headphones-Red/dp/B008FQKKB0/ref=sr_1_2?ie=UTF8&qid=1417031890&sr=8-2&keywords=onkyo+es-hf300)
+## What to Buy
+The headphone market is huge, and it can be hard to sort through all of the junk and find the headphones you actually want. Since you're looking for headphones for audio production, focus on headphones that are detailed, balanced, transparent (not literally see-through, but accurate). Many headphones are designed for enjoyment only, and can represent music in a way that is inaccurate. Be especially wary of headphones with overemphasized bass or treble. This may seem like a lot of trouble, but there are a plethora of buying guides, review sites, and forums on the internet to help you make the right choice. Keep in mind that some sources are more reliable than others.
 
-#### Supra-aural
-* [Yamaha HPH-200](http://www.amazon.com/Yamaha-HPH200BL-HPH-200BL-Headphone/dp/B00591GIQK/ref=sr_1_1?ie=UTF8&qid=1417031721&sr=8-1&keywords=yamaha+hph-200&pebp=1417031528084)
-* [Sennheiser Momentum On-Ear](http://www.amazon.com/Sennheiser-Momentum-On-Ear-Headphone/dp/B00DKPXVEY)
-
-#### Earbuds
-* **NO**
-
-#### IEMs
-* 
+**You can find some recommendations here:**
+* [Head-Fi Buying Guide](http://www.head-fi.org/a/head-fi-buying-guide-introduction)
+* [InnerFidelity's Wall of Fame](http://www.innerfidelity.com/content/innerfidelitys-wall-fame)

@@ -22,6 +22,7 @@ Please note that articles that appear in the _Pages_ sidebar but not on the home
 
 ## Audio
 * [[Understanding Digital Audio Encoding]]
+* [[Getting the Right Gear]]
 * [Site: Music Theory for Musicians and Normal People](http://tobyrush.com/theorypages/index.html)
 
 ## Game Design

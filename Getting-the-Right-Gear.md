@@ -26,7 +26,7 @@ _The Yuin Pk series contains some of the few high end earbuds._
 IEMs are the type of headphones that are stuck into the ear like an earplug. These are often called earbuds, even though they are actually very different things. IEMs are the best type of headphones for portable use, as they tend to be very good at blocking external noises. They are often used by performers when performing live, as they are very small and can be used very discretely. High end IEMs can be custom molded, making them more comfortable and accurate.
 
 ![UE Customs](http://www.blogcdn.com/www.engadget.com/media/2012/05/ue-personal-monitor-black-back.jpg)  
-_The Ultimate Ears custom IEMs are a well known brand of custom IEMs._
+_The Ultimate Ears Customs are a well known brand of custom IEMs._
 
 ## General Headphone Terminology
 
@@ -37,7 +37,7 @@ The type of headphones that are labeled as "noise canceling headphones" are acti
 Closed headphones have earcups that are covered completely by solid materials, whereas open headphones have earcups that are open to the surround environment. Because of this, open headphones have very low sound isolation and closed headphones **tend to** have higher noise isolation. Why have open headphones? Because they can sound much better. With nature sound, closed headphones allow for sound to get congested inside the earcups. Open headphones enable sound to breathe, allowing for clearer sound. Due to the way they're designed all IEMs are closed, and all earbuds are open. Circumaural and supra-aural headphones can be either, although most supra-aural headphones are closed.
 
 ![Open vs Closed](http://blog.mobilemars.com/wp-content/uploads/2013/11/closed-vs-open-back-headphones.jpg)  
-_Notice the difference between material on the back of the earcups._
+_Notice the difference in material on the back of the earcups._
 
 ## Recommendations Product
 ### Headphones

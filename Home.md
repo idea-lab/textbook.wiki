@@ -23,6 +23,8 @@ Please note that articles that appear in the _Pages_ sidebar but not on the home
 ## Audio
 * [[Understanding Digital Audio Encoding]]
 * [[Getting the Right Gear]]
+* [Catalog: Head-Fi Buying Guide](http://www.head-fi.org/a/head-fi-buying-guide-introduction)
+* [Article: InnerFidelity's Wall of Fame](http://www.innerfidelity.com/content/innerfidelitys-wall-fame)
 * [Site: Music Theory for Musicians and Normal People](http://tobyrush.com/theorypages/index.html)
 
 ## Game Design

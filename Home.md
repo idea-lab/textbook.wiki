@@ -18,6 +18,7 @@ Please note that articles that appear in the _Pages_ sidebar but not on the home
 ## 2D Graphics
 * [Application: Gimp Image Editor](http://www.gimp.org/)
 * [Application: Inkscape Vector Editor](https://inkscape.org/en/)
+* [Article: Bitmap vs Vector](http://www.prepressure.com/library/file-formats/bitmap-versus-vector)
 * [[Basics of 2D Art]]
 * [Online Tool: Online Color Wheel and Color Scheme Selector](https://color.adobe.com/)
 

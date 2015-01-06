@@ -9,16 +9,20 @@ Please note that articles that appear in the _Pages_ sidebar but not on the home
 # Lesson Tree
 
 ## Coding 
+* [Application: Brackets Text Editor](http://brackets.io/)
 
 #### Getting Started 
 1. [[Getting Started with GitHub And C9]]
 2. [[Configuring a Website with GitHub]]
 
-## 2D Art and Graphical Design
+## 2D Graphics
+* [Application: Gimp Image Editor](http://www.gimp.org/)
+* [Application: Inkscape Vector Editor](https://inkscape.org/en/)
 * [[Basics of 2D Art]]
-* [Tool: Online Color Wheel and Color Scheme Selector](https://color.adobe.com/)
+* [Online Tool: Online Color Wheel and Color Scheme Selector](https://color.adobe.com/)
 
-## 3D Art
+## 3D Graphics
+* [Application: Blender 3D Modeler](http://www.blender.org/)
 
 ## Audio
 * [[Understanding Digital Audio Encoding]]

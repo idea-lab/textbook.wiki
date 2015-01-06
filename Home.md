@@ -24,6 +24,7 @@ Please note that articles that appear in the _Pages_ sidebar but not on the home
 
 ## 3D Graphics
 * [Application: Blender 3D Modeler](http://www.blender.org/)
+* [Online Tutorial: Official Blender Tutorials](http://www.blender.org/support/tutorials/)
 
 ## Audio
 * [[Understanding Digital Audio Encoding]]

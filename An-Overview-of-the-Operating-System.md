@@ -11,4 +11,5 @@ Mac OS X is exclusively (with exception to [hackintosh](https://en.wikipedia.org
 
 ## Linux
 
-## Chrome OS
+## Google Chrome OS
+Chrome OS is a newcomer to the OS market, and is based entirely around what is arguably the single most used program on the computer today: Google Chrome. This means that Chrome OS has a very little functionality compared to other operations systems. So why get Chrome OS? It's fast, convenient, and really cheap. Because Chrome OS pretty much just Chrome and a wallpaper in the back, it's super lightweight. This means even computers with very cheap and low end hardware can still run Chrome OS at a decent speed. Chrome OS can run other applications as well. Of course the meager number of Chrome OS apps available pales in comparison to the robust software library of Windows, but support has been growing and you'd be surprised how much one can do nowadays with nothing but a web browser.

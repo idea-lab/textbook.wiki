@@ -38,7 +38,8 @@ Please note that articles that appear in the _Pages_ sidebar but not on the home
 * [Guide: Music Theory for Musicians and Normal People](http://tobyrush.com/theorypages/index.html)
 
 ## Game Design
-* [Channel: Extra Credits (For Videos on Everything Game Design)](https://www.youtube.com/user/ExtraCreditz)
+* [Youtube Channel: Extra Credits (For Videos on Everything Game Design)](https://www.youtube.com/user/ExtraCreditz)
+* [Youtube Playlist: A Brief History of Graphics](https://www.youtube.com/playlist?list=PLOQZmjD6P2HlOoEVKOPaCFvLnjP865X1f)
 
 
 _More coming soon..._

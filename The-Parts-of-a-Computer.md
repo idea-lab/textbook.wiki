@@ -11,6 +11,8 @@
 
 ## Sound Card
 
+## Power Supply
+
 ## Internal Peripherals
 
 ## External Peripherals

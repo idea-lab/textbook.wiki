@@ -9,7 +9,9 @@ That being said, some power users and developers may find Microsoft's systems to
 
 ## Apple Mac OS X
 ![OS X Yosemite Desktop](http://cdn5.trendblog.net/wp-content/uploads/2014/06/OS-X-yosemite.png)
-Mac OS X runs exclusively (with exception to [hackintosh](https://en.wikipedia.org/wiki/OSx86)) on Macs. OS X is far more aesthetically focused than Windows. Designed to look sleek and move smoothly, OS X is certainly very pretty, but has a tendency to oversimplify certain functionality for the sake of creating a very polished and easy to use experience. This may or may not be a problem for you, however, as OS X has become much more functional for developers over the years.
+Mac OS X runs exclusively (with exception to [hackintosh](https://en.wikipedia.org/wiki/OSx86)) on Macs. OS X is far more aesthetically focused than Windows. Designed to look sleek and move smoothly, OS X is certainly very pretty, but has a tendency to oversimplify certain functionality for the sake of creating a very polished and easy to use experience. This may or may not be a problem for you, however, as OS X has become much more functional for developers over the years. OSX is historically also not very virus-prone, both because of the seamless hardware-software integration and because of lower popularity. Because of the lower popularity, OSX does not have many of the applications that Windows has. This is only a real problem, however, with games and niche purposes. Even then you can use Wine to run .exes through a Mac. Most major software is either ported to Mac or has a OSX counterpart.
+   Overall, Macs are if you want a simpler and cleaner workspace, and you are not as focused on niche apps. 
+
 
 ## Linux
 ![Ubuntu Desktop](https://i.stack.imgur.com/KXAEa.png)

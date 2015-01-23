@@ -36,6 +36,7 @@ Please note that articles that appear in the _Pages_ sidebar but not on the home
 * [Catalog: Head-Fi Buying Guide](http://www.head-fi.org/a/head-fi-buying-guide-introduction)
 * [Article: InnerFidelity's Wall of Fame](http://www.innerfidelity.com/content/innerfidelitys-wall-fame)
 * [Guide: Music Theory for Musicians and Normal People](http://tobyrush.com/theorypages/index.html)
+* [Application: Pro Tools First DAW](http://apps.avid.com/ProToolsFirst/)
 
 ## Game Design
 * [Youtube Channel: Extra Credits (For Videos on Everything Game Design)](https://www.youtube.com/user/ExtraCreditz)

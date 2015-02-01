@@ -7,8 +7,6 @@ Due to limited time and resources, we can't write articles for everything under 
 Please note that articles that appear in the _Pages_ sidebar but not on the home page are unfinished and should you choose to view them you are to do so at your own risk.
 
 # Lesson Tree
-## Before you Start
-* [IdeaLab Creative Suite 1](https://docs.google.com/document/d/1tzgm6F4WDFmzp52a3BabGRUgS0vV4tFWJEgNH7qT9sE/edit?usp=sharing)
 
 ## Coding 
 * [Online Tutorial: W3Schools Online Web Development Textbook](http://www.w3schools.com/)

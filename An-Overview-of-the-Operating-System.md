@@ -9,7 +9,7 @@ That being said, some power users and developers may find Microsoft's systems to
 
 ## Apple Mac OS X
 ![OS X Yosemite Desktop](http://cdn5.trendblog.net/wp-content/uploads/2014/06/OS-X-yosemite.png)
-Mac OS X runs exclusively (with exception to [hackintosh](https://en.wikipedia.org/wiki/OSx86)) on Macs. OS X is far more aesthetically focused than Windows. Designed to look sleek and move smoothly, OS X is certainly very pretty, but has a tendency to oversimplify certain functionality for the sake of creating a very polished and easy to use experience. This may or may not be a problem for you, however, as OS X has become much more functional for developers over the years. OS X also has a marginally smaller software library than that of Windows, but this is usually not a outside of niche software and games. Furthermore, most Windows software can be emulated effectively on OS X using Wine. 
+Mac OS X runs exclusively (with the exception of [hackintosh](https://en.wikipedia.org/wiki/OSx86)) on Macs. OS X is far more aesthetically focused than Windows. Designed to look sleek and move smoothly, it is certainly very pretty, but has a tendency to oversimplify certain functionality for the sake of creating a very polished and easy to use experience. This may or may not be a problem for you, however, as OS X has become much more functional for developers over the years. OS X also has a marginally smaller software library than that of Windows, but this is usually not a problem outside of niche software and games. Furthermore, most Windows software can be emulated effectively on OS X using Wine. 
 
 ## Linux
 ![Ubuntu Desktop](https://i.stack.imgur.com/KXAEa.png)

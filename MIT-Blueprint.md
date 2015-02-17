@@ -8,7 +8,7 @@
 ## Download and Install the Following:
 ### Sublime Text 3: [[http://www.sublimetext.com/3]]  
 ### Gimp: [[http://www.gimp.org/downloads/]]  
-### Git [[https://windows.github.com/]]
+### Git [[https://windows.github.com/]] (Windows) [[https://mac.github.com/]] (Mac)
 ### Node.js [[http://nodejs.org/]]
 ### Bower [[http://bower.io/]] (Install using command prompt or equivalent)
 ### Brunch [[http://brunch.io/]] (Install using command prompt or equivalent)

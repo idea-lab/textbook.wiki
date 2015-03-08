@@ -9,3 +9,5 @@ More quotes:
 *"The whole art of teaching is only the art of awakening the natural curiosity of young minds for the purpose of satisfying it afterwards." - Anatole France*
 
 *"I am always doing that which I cannot do, in order that I may learn how to do it." - Pablo Picasso*
+
+*"Try to learn something about everything and everything about something." - Thomas Huxley*

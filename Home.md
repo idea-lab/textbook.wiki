@@ -1,4 +1,4 @@
-**IdeaLab Online Textbook**
+``**IdeaLab Online Textbook**
 ====================
 Welcome to the IdeaLab online textbook! In the future, this will serve as the hub of all learning materials and lessons. This is currently a very early work in progress, so please be patient if what you're looking for isn't here.
 
@@ -13,7 +13,8 @@ Please note that articles that appear in the _Pages_ sidebar but not on the home
 * [Online Tutorial: Codecademy Online Coding Lessons](http://www.codecademy.com/)
 
 **Algorithms**
-* 
+* Graph Traversal
+    * [[Dijkstra's-Algorithm]]
 
 #### Getting Started 
 1. [[Getting Started with GitHub And C9]]

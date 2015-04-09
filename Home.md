@@ -15,7 +15,7 @@ Please note that articles that appear in the _Pages_ sidebar but not on the home
 **Algorithms**
 * Graph Traversal
     * [[Dijkstra's-Algorithm]]
-    * 
+    * [[BFS]]
 
 #### Getting Started 
 1. [[Getting Started with GitHub And C9]]

@@ -1,0 +1,1 @@
+Breadth First Search (BFS) is a graph traversal/search algorithm, usually used for finding distance

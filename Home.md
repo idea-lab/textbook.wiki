@@ -12,6 +12,9 @@ Please note that articles that appear in the _Pages_ sidebar but not on the home
 * [Online Tutorial: W3Schools Online Web Development Textbook](http://www.w3schools.com/)
 * [Online Tutorial: Codecademy Online Coding Lessons](http://www.codecademy.com/)
 
+**Algorithms**
+* 
+
 #### Getting Started 
 1. [[Getting Started with GitHub And C9]]
 2. [[Configuring a Website with GitHub]]

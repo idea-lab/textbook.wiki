@@ -12,7 +12,7 @@ Please note that articles that appear in the _Pages_ sidebar but not on the home
 * [Online Tutorial: W3Schools Online Web Development Textbook](http://www.w3schools.com/)
 * [Online Tutorial: Codecademy Online Coding Lessons](http://www.codecademy.com/)
 
-**Algorithms**
+**Algorithms** (Unfinished)
 * Graph Traversal
     * [[Dijkstra's-Algorithm]]
     * [[BFS]]
